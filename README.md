@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0115-distinct-subsequences) |
+| [0344-reverse-string](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0344-reverse-string) |
 | [0856-score-of-parentheses](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0940-distinct-subsequences-ii) |
@@ -286,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0344-reverse-string](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0344-reverse-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
