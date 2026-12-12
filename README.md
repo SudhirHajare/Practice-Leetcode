@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0014-longest-common-prefix) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0032-longest-valid-parentheses) |
@@ -395,4 +397,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/2301-match-substring-after-replacement) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
