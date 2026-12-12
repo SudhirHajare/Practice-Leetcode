@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0032-longest-valid-parentheses) |
 | [0115-distinct-subsequences](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0115-distinct-subsequences) |
 | [0344-reverse-string](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0344-reverse-string) |
+| [0796-rotate-string](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0940-distinct-subsequences-ii) |
@@ -396,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String Matching
 |  |
 | ------- |
+| [0796-rotate-string](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0796-rotate-string) |
 | [2301-match-substring-after-replacement](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/2301-match-substring-after-replacement) |
 ## Trie
 |  |
