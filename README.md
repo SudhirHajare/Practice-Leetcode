@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1838-frequency-of-the-most-frequent-element](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1872-stone-game-viii](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/1872-stone-game-viii) |
 | [1882-process-tasks-using-servers](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/1882-process-tasks-using-servers) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2029-stone-game-ix](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/2029-stone-game-ix) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/1903-largest-odd-number-in-string) |
 | [1927-sum-game](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2301-match-substring-after-replacement](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/2409-count-days-spent-together) |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/0344-reverse-string) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/SudhirHajare/Practice-Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Matrix
